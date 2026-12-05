@@ -1,4 +1,4 @@
-# 🚦 Traffic Congestion Prediction Dashboard
+# 🚦 Traffic  Analytics Prediction Dashboard
 
 An interactive, machine-learning-based web application that predicts traffic congestion and provides traffic-related insights through a user-friendly Streamlit dashboard.
 
@@ -111,7 +111,7 @@ This project integrates the **TomTom API** for location search and live traffic 
 ## 📂 Project Structure
 
 ```text
-traffic-congestion-prediction/
+traffic_Analytics/
 │
 ├── app.py
 ├── gps_traffic.py
@@ -141,13 +141,13 @@ Follow these steps to run the project on your local computer.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/DolaiBharath/traffic_congestion_prediction18.git
+git clone https://github.com/Hmanoj1727/Large-scale-traffic-data-analytics-for-intelligent-traffic-prediction.git
 ```
 
 ### Step 2: Open the Project Folder
 
 ```bash
-cd traffic_congestion_prediction18
+cd Traffic_Analytics
 ```
 
 ### Step 3: Create a Virtual Environment
@@ -292,7 +292,7 @@ Prediction Results      TomTom Traffic API
 
 ## 👨‍💻 Author
 
-**Bharath Dolai**
+**H.Manoj**
 
 GitHub: https://github.com/DolaiBharath
 ### Deployed link :https://trafficcongestionprediction18git-g6sjr4kx8zukkflkmecfij.streamlit.app/

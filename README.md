@@ -294,7 +294,7 @@ Prediction Results      TomTom Traffic API
 
 **H.Manoj**
 
-GitHub: https://github.com/DolaiBharath
+GitHub: https://github.com/Hmanoj1727
 ### Deployed link :https://trafficcongestionprediction18git-g6sjr4kx8zukkflkmecfij.streamlit.app/
 
 ## 📄 License
